@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Cumpleaños Pamiori</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        /* Estilos personalizados para fuentes y colores */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #FDF8F5; /* Un color crema suave de fondo */
+        }
+        .font-display {
+            font-family: 'Playfair Display', serif;
+        }
+        .card {
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        }
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+        /* Colores inspirados en las imágenes */
+        .bg-rose-custom { background-color: #E6C4C0; }
+        .text-rose-custom { color: #E6C4C0; }
+        .border-rose-custom { border-color: #E6C4C0; }
+
+        .bg-peach-custom { background-color: #F2D7D5; }
+        .text-peach-custom { color: #F2D7D5; }
+
+        .bg-mauve-custom { background-color: #C3A6A0; }
+        .text-mauve-custom { color: #C3A6A0; }
+        
+        .bg-deep-mauve-custom { background-color: #A98B84; }
+        .text-deep-mauve-custom { color: #A98B84; }
+
+        .bg-cream-custom { background-color: #F5EBE0; }
+        
+        .section-card {
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- NAVEGACIÓN -->
+    <nav class="bg-cream-custom/80 backdrop-blur-lg sticky top-0 z-50 shadow-md">
+        <div class="container mx-auto px-6 py-3 flex justify-between">
+            <a href="#home" class="font-bold text-xl text-deep-mauve-custom">Para Pamiori <3</a>
+            <div class="hidden md:flex space-x-8 items center">
+                <a href="#home" class="text-gray-600 hover:text-deep-mauve-custom transition">Inicio</a>
+                <a href="#coupon" class="text-gray-600 hover:text-deep-mauve-custom transition">Cupones</a>
+                <a href="#gift" class="text-gray-600 hover:text-deep-mauve-custom transition">Regalo</a>
+
+            </div>
+            <button id="mobile-menu-button" class="md:hidden text-gray-600 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+        <!-- Menú Móvil -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4 items-center">
+            <a href="#home" class="block py-2 text-gray-600 hover:text-deep-mauve-custom">Inicio</a>
+            <a href="#coupon" class="block py-2 text-gray-600 hover:text-deep-mauve-custom">Cupones</a>
+            <a href="#gift" class="block py-2 text-gray-600 hover:text-deep-mauve-custom">Regalo</a>
+        </div>
+    </nav>
+
+    <!-- SECCIÓN DE INICIO (HOME) -->
+    <header id="home" class="relative min-h-screen flex items-center justify-center overflow-hidden bg-cream-custom py-20">
+        <div class="container mx-auto px-6 text-center">
+             <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="text-left">
+                    <p class="text-lg text-gray-500">HOLA MIORI,</p>
+                    <h1 class="text-6xl md:text-8xl font-black text-gray-800 font-display leading-tight">FELIZ</h1>
+                    <h1 class="text-6xl md:text-8xl font-black text-gray-800 font-display leading-tight">CUMPLEAÑOS! &lt;3</h1>
+                </div>
+                <div class="relative w-full h-[500px]">
+                    <img src="https://happybirthday.keepsake.id/wp-content/uploads/sites/2/2023/01/flowers.png"
+                        alt="Ramo de rosas rosadas" class="absolute inset-0 w-xs h-xs object-cover rounded-lg shadow-2xl transform -rotate-3">
+                    
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- SECCIÓN DE LA CARTA -->
+    <section id="letter" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div>
+                     <img src="./imgs/foto2.jfif" alt="Foto de pareja feliz" class="rounded-lg shadow-xl w-full">
+                </div>
+                <div class="text-left">
+                    <h2 class="text-4xl font-bold font-display mb-4">ESTAMOS TAN FELICES</h2>
+                    <p class="text-lg text-gray-600 leading-relaxed">
+                        ¡Feliz cumpleaños, Pam! 🎉 21 años de risas, locuras y metas por cumplir. Sé que cada meta que te propongas la vas a lograr, porque eres muy talentosa 21 años siendo increíble, y apenas estás empezando.
+                    </p>
+                </div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-16 items-center mt-20">
+                 <div class="text-left md:order-2">
+                    <h2 class="text-4xl font-bold font-display mb-4">PUCHACAMONES</h2>
+                    <p class="text-lg text-gray-600 leading-relaxed">
+                        Tienes un corazón enorme y una mente brillante. Pam, eres de esas personas que convierten cualquier momento en un recuerdo especial. Que cada meta que sueñes se convierta en tu siguiente victoria Que la vida te siga regalando razones para sonreír.
+                    </p>
+                </div>
+                <div class="md:order-1">
+                     <img src="./imgs/foto4.jfif" alt="Otra foto de la pareja" class="rounded-lg shadow-xl w-full">
+                </div>
+            </div>
+             <div class="text-center mt-24">
+                <h2 class="text-4xl font-bold font-display mb-4">UNA VEZ MÁS</h2>
+                 <p class="max-w-3xl mx-auto text-lg text-gray-600 leading-relaxed">
+                    Feliz cumpleaños a nuestra gran amiga, mi alma gemela. Gracias por ser tan increíble, queremos que tu brillo se mantenga encendido y no se apage nunca.
+                    <br><br>
+                    Te deseo todo el amor, la felicidad y el éxito del mundo. Que todos tus sueños y deseos se hagan realidad, y que este año esté lleno de nuevas aventuras y momentos inolvidables. Espero poder compartir muchos más cumpleaños contigo y crear juntos muchos más recuerdos maravillosos.
+                    <br><br>
+                    Que tu día sea tan hermoso como te mereces. ¡Te queremos más de lo que las palabras pueden expresar! <3
+                </p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- SECCIÓN DE TARJETAS INTERACTIVAS -->
+    <section class="py-20 bg-cream-custom">
+    <div class="container mx-auto px-6">
+        <div class="flex flex-wrap justify-center gap-8">
+            <!-- Tarjeta: Carta -->
+            <a href="#letter" class="card block rounded-lg overflow-hidden shadow-lg group">
+                <div class="h-64 w-64 bg-gray-300 section-card" 
+                     style="background-image: url('https://happybirthday.keepsake.id/wp-content/uploads/sites/2/2023/01/letter.png');">
+                </div>
+                <div class="p-6 bg-white text-center">
+                    <h3 class="text-2xl font-bold font-display">CARTA</h3>
+                    <span class="mt-4 inline-block bg-mauve-custom text-white px-6 py-2 rounded-full group-hover:bg-deep-mauve-custom transition">LEERLA</span>
+                </div>
+            </a>
+
+            <!-- Tarjeta: Cupones -->
+            <a href="#coupon" class="card block rounded-lg overflow-hidden shadow-lg group">
+                <div class="h-64 w-64 bg-gray-300 section-card" 
+                     style="background-image: url('https://happybirthday.keepsake.id/wp-content/uploads/sites/2/2023/01/coupons-1.png');">
+                </div>
+                <div class="p-6 bg-white text-center">
+                    <h3 class="text-2xl font-bold font-display">CUPONES</h3>
+                    <span class="mt-4 inline-block bg-mauve-custom text-white px-6 py-2 rounded-full group-hover:bg-deep-mauve-custom transition">RECLAMARLOS</span>
+                </div>
+            </a>
+
+            <!-- Tarjeta: Regalo -->
+            <a href="#gift" class="card block rounded-lg overflow-hidden shadow-lg group">
+                <div class="h-64 w-64 bg-gray-300 section-card" 
+                     style="background-image: url('https://happybirthday.keepsake.id/wp-content/uploads/sites/2/2023/01/gift-1.png');">
+                </div>
+                <div class="p-6 bg-white text-center">
+                    <h3 class="text-2xl font-bold font-display">REGALO</h3>
+                    <span class="mt-4 inline-block bg-mauve-custom text-white px-6 py-2 rounded-full group-hover:bg-deep-mauve-custom transition">CLIC PARA ABRIR</span>
+                </div>
+            </a>
+        </div>
+    </div>
+</section>
+
+
+
+    <!-- SECCIÓN DE CUPONES -->
+    <section id="coupon" class="py-20 bg-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold font-display mb-8">Cupones</h2>
+            <p class="text-lg text-gray-600 mb-12">¡A ti que te gustan los Cupones!</p>
+            <div class="grid md:grid-cols-3 gap-8 max-w-4xl mx-auto">
+                <div class="border-2 border-dashed border-rose-custom p-8 rounded-lg">
+                    <h3 class="text-xl font-bold mb-2">Vale por Mr Joy</h3>
+                    <p class="text-gray-500">Divertamonos Juntos</p>
+                </div>
+                <div class="border-2 border-dashed border-rose-custom p-8 rounded-lg">
+                    <h3 class="text-xl font-bold mb-2">Vale por una Bajada</h3>
+                    <p class="text-gray-500">Pide desde Tripita hasta un Papa Queens</p>
+                </div>
+                <div class="border-2 border-dashed border-rose-custom p-8 rounded-lg">
+                    <h3 class="text-xl font-bold mb-2">Vale para Cineplanet</h3>
+                    <p class="text-gray-500">Tú eliges las películas, (R) NO INCLUYE ESTRENOS.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE REGALO -->
+    <section id="gift" class="py-20 bg-peach-custom text-center">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold font-display text-white mb-4">Un Regalo Especial Para Ti</h2>
+            <p class="text-white text-lg mb-8">Espero que te guste esta pequeña sorpresa.</p>
+            <a href="https://gifft.me/es/o/d/saq3c70q5syd27tl1jh43n3g" target="_blank" rel="noopener noreferrer" class="inline-block bg-white text-deep-mauve-custom font-bold px-10 py-4 rounded-full shadow-lg hover:scale-105 transition-transform">
+                ¡ABRIR MI REGALO!
+            </a>
+        </div>
+    </section>
+
+
+
+    <!-- FOOTER -->
+    <footer class="bg-cream-custom py-8 text-center">
+        <p class="text-gray-600">Hecho con todo mi amor para Pamiori.</p>
+        <p class="text-deep-mauve-custom font-bold mt-2">De Puchacamones</p>
+    </footer>
+
+    <script>
+        // Script para el menú móvil
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Cerrar menú móvil al hacer clic en un enlace
+        const mobileLinks = mobileMenu.getElementsByTagName('a');
+        for (let link of mobileLinks) {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+            
+        }
+        
+        
+    </script>
+
+</body>
+</html>
